@@ -6,7 +6,7 @@ services:
       APP_PORT: 3030
 
   app:
-    image: ghcr.io/onkr0d/titanic/trimmer:v2.1.6@sha256:7c3af75aecf2854c02e98e09194ec497ce7561de39879bd2100a693f27950f65
+    image: ghcr.io/onkr0d/titanic/trimmer:v2.1.7@sha256:d820e2c4bcf8f89b00d73041e169437fd25cfc1f4cdf5f9513abf4dbc682834a
     user: "0:0"
     restart: unless-stopped
     # no published ports on purpose: the app has no auth; Umbrel's app_proxy provides it
