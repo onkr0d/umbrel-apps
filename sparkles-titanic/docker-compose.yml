@@ -6,7 +6,7 @@ services:
       APP_PORT: 3031
 
   app:
-    image: ghcr.io/onkr0d/titanic/titanic:v1.7.0@sha256:087999398d01f6f67d316497af195b21b1c4af4150019e7e8939345e73f35090
+    image: ghcr.io/onkr0d/titanic/titanic:v1.8.0@sha256:0011b08f891e6454489cb4439765c4bfaefdd54248cec887781c6da3ab3d7171
     # root: the bind mounts below are host-owned and uid 1000 cannot write them (see 80b9a9a)
     user: "0:0"
     restart: unless-stopped
